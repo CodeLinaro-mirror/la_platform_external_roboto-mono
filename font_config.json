@@ -1,0 +1,11 @@
+[
+    {
+        "name": "monospace",
+        "fonts": [
+            {
+                "file": "RobotoMono-Regular.ttf",
+                "supportedAxes": "wght"
+            }
+        ]
+    }
+]
