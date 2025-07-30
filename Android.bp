@@ -32,3 +32,11 @@ prebuilt_font {
     name: "RobotoMono-Regular.ttf",
     src: "fonts/variable/RobotoMono\\[wght\\].ttf",
 }
+
+filegroup {
+    name: "RobotoMono",
+    srcs: ["font_config.json"],
+    required: [
+      "RobotoMono-Regular.ttf",
+    ],
+}
