@@ -1,0 +1,16 @@
+name: "Roboto Mono"
+description:
+    "Roboto Mono is a monospaced addition to the Roboto type family."
+
+third_party {
+  identifier {
+    type: "Git"
+    value: "https://github.com/googlefonts/RobotoMono"
+    primary_source: true
+    version: "v3.001"
+  }
+  version: "v3.001"
+  last_upgrade_date { year: 2025 month: 5 day: 9 }
+  license_type: NOTICE
+}
+
